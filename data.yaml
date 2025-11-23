@@ -1,0 +1,18 @@
+# Train/val/test sets
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+# Number of classes
+nc: 6
+
+# Class names
+names: ['human', 'cat', 'dog', 'bird', 'cow', 'horse']
+
+# Dataset information (from Roboflow)
+roboflow:
+  workspace: zoplok-ksbdw
+  project: human-detection-qrsic-kaq8h
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/zoplok-ksbdw/human-detection-qrsic-kaq8h/dataset/1
